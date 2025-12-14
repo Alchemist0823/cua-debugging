@@ -1,0 +1,151 @@
+{
+  "start_url": "https://example.com",
+  "total_states_visited": 5,
+  "total_actions_taken": 12,
+  "errors_found": [
+    {
+      "state_id": "state_4",
+      "error_description": "404 Page Not Found - The requested page could not be found",
+      "path_to_error": [
+        {
+          "action_id": "action_1",
+          "action_type": "click",
+          "target_element": {
+            "element_id": "nav_products",
+            "element_type": "link",
+            "description": "Products menu item",
+            "coordinates": {"x": 250, "y": 45},
+            "input_value": null
+          },
+          "input_value": null,
+          "timestamp": "2025-12-13T10:30:15.123456"
+        },
+        {
+          "action_id": "action_3",
+          "action_type": "click",
+          "target_element": {
+            "element_id": "broken_link",
+            "element_type": "link",
+            "description": "View Details button",
+            "coordinates": {"x": 400, "y": 320},
+            "input_value": null
+          },
+          "input_value": null,
+          "timestamp": "2025-12-13T10:30:22.654321"
+        }
+      ],
+      "screenshot_path": "screenshots/state_4.png"
+    },
+    {
+      "state_id": "state_5",
+      "error_description": "Form validation error - Email format is invalid",
+      "path_to_error": [
+        {
+          "action_id": "action_5",
+          "action_type": "click",
+          "target_element": {
+            "element_id": "contact_link",
+            "element_type": "link",
+            "description": "Contact Us",
+            "coordinates": {"x": 650, "y": 45},
+            "input_value": null
+          },
+          "input_value": null,
+          "timestamp": "2025-12-13T10:30:45.111111"
+        },
+        {
+          "action_id": "action_6",
+          "action_type": "input",
+          "target_element": {
+            "element_id": "email_input",
+            "element_type": "input_email",
+            "description": "Email address field",
+            "coordinates": {"x": 300, "y": 250},
+            "input_value": "test"
+          },
+          "input_value": "test",
+          "timestamp": "2025-12-13T10:30:48.222222"
+        },
+        {
+          "action_id": "action_7",
+          "action_type": "click",
+          "target_element": {
+            "element_id": "submit_btn",
+            "element_type": "button",
+            "description": "Submit button",
+            "coordinates": {"x": 300, "y": 400},
+            "input_value": null
+          },
+          "input_value": null,
+          "timestamp": "2025-12-13T10:30:51.333333"
+        }
+      ],
+      "screenshot_path": "screenshots/state_5.png"
+    }
+  ],
+  "all_paths": [],
+  "all_states": {
+    "state_1": {
+      "state_id": "state_1",
+      "url": "",
+      "screenshot_hash": "a1b2c3d4e5f67890",
+      "elements": [
+        {
+          "element_id": "nav_products",
+          "element_type": "link",
+          "description": "Products menu item",
+          "coordinates": {"x": 250, "y": 45},
+          "input_value": null
+        },
+        {
+          "element_id": "nav_about",
+          "element_type": "link",
+          "description": "About Us menu item",
+          "coordinates": {"x": 350, "y": 45},
+          "input_value": null
+        },
+        {
+          "element_id": "search_input",
+          "element_type": "input_text",
+          "description": "Search box",
+          "coordinates": {"x": 800, "y": 45},
+          "input_value": "test search"
+        }
+      ],
+      "has_error": false,
+      "error_description": null
+    },
+    "state_2": {
+      "state_id": "state_2",
+      "url": "",
+      "screenshot_hash": "b2c3d4e5f6789012",
+      "elements": [
+        {
+          "element_id": "product_1",
+          "element_type": "link",
+          "description": "Product Card 1",
+          "coordinates": {"x": 200, "y": 200},
+          "input_value": null
+        }
+      ],
+      "has_error": false,
+      "error_description": null
+    },
+    "state_4": {
+      "state_id": "state_4",
+      "url": "",
+      "screenshot_hash": "d4e5f67890123456",
+      "elements": [],
+      "has_error": true,
+      "error_description": "404 Page Not Found - The requested page could not be found"
+    },
+    "state_5": {
+      "state_id": "state_5",
+      "url": "",
+      "screenshot_hash": "e5f6789012345678",
+      "elements": [],
+      "has_error": true,
+      "error_description": "Form validation error - Email format is invalid"
+    }
+  }
+}

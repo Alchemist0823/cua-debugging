@@ -1,0 +1,9 @@
+cua-agent
+cua-computer
+cua-som
+litellm
+python-dotenv
+google-cloud-aiplatform
+google-genai
+imagehash
+Pillow

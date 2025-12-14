@@ -1,0 +1,455 @@
+{
+  "start_url": "https://apple.com",
+  "total_states_visited": 3,
+  "total_actions_taken": 15,
+  "errors_found": [],
+  "all_paths": [],
+  "all_states": {
+    "state_1": {
+      "state_id": "state_1",
+      "url": "",
+      "screenshot_hash": "bc1b683398ffaae5",
+      "perceptual_hash": "b373cccc8931316e",
+      "elements": [
+        {
+          "element_id": "nav_apple_logo",
+          "element_type": "link",
+          "description": "Apple Logo Home Link",
+          "coordinates": {
+            "x": 45,
+            "y": 97
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_store",
+          "element_type": "menu_item",
+          "description": "Store navigation link",
+          "coordinates": {
+            "x": 96,
+            "y": 120
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_mac",
+          "element_type": "menu_item",
+          "description": "Mac navigation link",
+          "coordinates": {
+            "x": 182,
+            "y": 121
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_ipad",
+          "element_type": "menu_item",
+          "description": "iPad navigation link",
+          "coordinates": {
+            "x": 210,
+            "y": 122
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_iphone",
+          "element_type": "menu_item",
+          "description": "iPhone navigation link",
+          "coordinates": {
+            "x": 315,
+            "y": 116
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_watch",
+          "element_type": "menu_item",
+          "description": "Watch navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_vision",
+          "element_type": "menu_item",
+          "description": "Vision navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_airpods",
+          "element_type": "menu_item",
+          "description": "AirPods navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_tv_home",
+          "element_type": "menu_item",
+          "description": "TV & Home navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_entertainment",
+          "element_type": "menu_item",
+          "description": "Entertainment navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_accessories",
+          "element_type": "menu_item",
+          "description": "Accessories navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_support",
+          "element_type": "menu_item",
+          "description": "Support navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_search",
+          "element_type": "button",
+          "description": "Search icon to open search overlay",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_bag",
+          "element_type": "button",
+          "description": "Shopping bag icon to open cart",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "banner_shop_link",
+          "element_type": "link",
+          "description": "'Shop >' link in the delivery notification banner",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "btn_learn_more",
+          "element_type": "button",
+          "description": "Blue 'Learn more' button for iPhone",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "btn_shop_iphone",
+          "element_type": "button",
+          "description": "Outlined 'Shop iPhone' button",
+          "coordinates": null,
+          "input_value": null
+        }
+      ],
+      "has_error": false,
+      "error_description": null
+    },
+    "state_2": {
+      "state_id": "state_2",
+      "url": "",
+      "screenshot_hash": "4e2b155014d6b3f2",
+      "perceptual_hash": "b8c71c5cc3705ec6",
+      "elements": [
+        {
+          "element_id": "region_selector",
+          "element_type": "dropdown",
+          "description": "Dropdown menu to select country or region (currently showing Canada (English))",
+          "coordinates": {
+            "x": 605,
+            "y": 41
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "continue_button",
+          "element_type": "button",
+          "description": "Continue button to confirm region selection",
+          "coordinates": {
+            "x": 917,
+            "y": 50
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "close_banner_button",
+          "element_type": "button",
+          "description": "Close (X) button for the region selection banner",
+          "coordinates": {
+            "x": 970,
+            "y": 24
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "apple_logo",
+          "element_type": "link",
+          "description": "Apple logo link to homepage",
+          "coordinates": {
+            "x": 30,
+            "y": 121
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_store",
+          "element_type": "menu_item",
+          "description": "Store navigation link",
+          "coordinates": {
+            "x": 94,
+            "y": 126
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_mac",
+          "element_type": "menu_item",
+          "description": "Mac navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_ipad",
+          "element_type": "menu_item",
+          "description": "iPad navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_iphone",
+          "element_type": "menu_item",
+          "description": "iPhone navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_watch",
+          "element_type": "menu_item",
+          "description": "Watch navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_vision",
+          "element_type": "menu_item",
+          "description": "Vision navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_airpods",
+          "element_type": "menu_item",
+          "description": "AirPods navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_tv_home",
+          "element_type": "menu_item",
+          "description": "TV & Home navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_entertainment",
+          "element_type": "menu_item",
+          "description": "Entertainment navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_accessories",
+          "element_type": "menu_item",
+          "description": "Accessories navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_support",
+          "element_type": "menu_item",
+          "description": "Support navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_search",
+          "element_type": "button",
+          "description": "Search icon button",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_bag",
+          "element_type": "button",
+          "description": "Shopping bag icon button",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "promo_shop_link",
+          "element_type": "link",
+          "description": "Shop link in the holiday delivery promo banner",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "learn_more_cta",
+          "element_type": "button",
+          "description": "Learn more button for iPhone",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "shop_iphone_cta",
+          "element_type": "button",
+          "description": "Shop iPhone button",
+          "coordinates": null,
+          "input_value": null
+        }
+      ],
+      "has_error": false,
+      "error_description": null
+    },
+    "state_3": {
+      "state_id": "state_3",
+      "url": "",
+      "screenshot_hash": "6169fbdb3f464762",
+      "perceptual_hash": "e6c8ec6c9331cc66",
+      "elements": [
+        {
+          "element_id": "apple_logo_home",
+          "element_type": "link",
+          "description": "Apple logo link to homepage",
+          "coordinates": {
+            "x": 36,
+            "y": 22
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_store",
+          "element_type": "menu_item",
+          "description": "Store navigation link",
+          "coordinates": {
+            "x": 88,
+            "y": 116
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_mac",
+          "element_type": "menu_item",
+          "description": "Mac navigation link",
+          "coordinates": {
+            "x": 184,
+            "y": 121
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_ipad",
+          "element_type": "menu_item",
+          "description": "iPad navigation link",
+          "coordinates": {
+            "x": 218,
+            "y": 117
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_iphone",
+          "element_type": "menu_item",
+          "description": "iPhone navigation link",
+          "coordinates": {
+            "x": 328,
+            "y": 114
+          },
+          "input_value": null
+        },
+        {
+          "element_id": "nav_watch",
+          "element_type": "menu_item",
+          "description": "Watch navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_vision",
+          "element_type": "menu_item",
+          "description": "Vision navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_airpods",
+          "element_type": "menu_item",
+          "description": "AirPods navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_tv_home",
+          "element_type": "menu_item",
+          "description": "TV & Home navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_entertainment",
+          "element_type": "menu_item",
+          "description": "Entertainment navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_accessories",
+          "element_type": "menu_item",
+          "description": "Accessories navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_support",
+          "element_type": "menu_item",
+          "description": "Support navigation link",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_search",
+          "element_type": "button",
+          "description": "Search magnifying glass icon",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "nav_cart",
+          "element_type": "button",
+          "description": "Shopping bag cart icon",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "banner_shop_link",
+          "element_type": "link",
+          "description": "'Shop >' link in the delivery promo banner",
+          "coordinates": null,
+          "input_value": null
+        },
+        {
+          "element_id": "shop_gifts_cta",
+          "element_type": "button",
+          "description": "Blue 'Shop gifts' call to action button",
+          "coordinates": null,
+          "input_value": null
+        }
+      ],
+      "has_error": false,
+      "error_description": null
+    }
+  }
+}

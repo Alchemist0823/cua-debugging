@@ -1,0 +1,21 @@
+Based on the screenshot provided:
+
+**1. Purpose of the Website**
+The primary purpose of the underlying page is **Google's cookie consent and data privacy gateway**. Before a user can access Google search or services, they are required to accept or reject data tracking policies. Additionally, an overlay from the browser (Microsoft Edge) is being displayed to promote the **download of the Microsoft Edge mobile app**.
+
+**2. Actions a User Can Perform**
+**On the Google Consent Form (Main Background):**
+*   **Reject All:** Click the blue "Alles afwijzen" button to decline non-essential cookies.
+*   **Accept All:** Click the dark blue "Alles accepteren" button to agree to all data collection.
+*   **Login:** Click the "Inloggen" button in the top right corner.
+
+**On the Microsoft Edge Popup (Foreground Overlay):**
+*   **Scan QR Code:** Use a phone camera to scan the displayed code to download the app.
+*   **Enter Email:** Type an email address into the text box to receive a download link.
+*   **Send Link:** Click the button (currently grayed out) to send the email after typing it.
+*   **Snooze:** Click the "Snooze" button to hide the notification temporarily.
+*   **Dismiss:** Click "Do not show" or the "X" in the top right corner to close the promotional window.
+*   **View Privacy Policy:** Click the "Microsoft Privacy Statement" link.
+
+**General Browser Action:**
+*   **Exit Full Screen:** Press and hold the "Esc" key as instructed by the top black banner.
